@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gray-950: #0a0a0f;
+  --color-gray-900: #111118;
+  --color-gray-800: #1e1e2a;
+  --color-gray-700: #2d2d3d;
+  --color-gray-600: #4a4a5a;
+  --color-gray-500: #6b6b7b;
+  --color-gray-400: #9ca3af;
+  --color-gray-300: #d1d5db;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2d2d3d #111118;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #111118;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #2d2d3d;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #4a4a5a;
+}
+
+::selection {
+  background: rgba(124, 58, 237, 0.4);
+}
+
+body {
+  background-color: #0a0a0f;
+  color: white;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
